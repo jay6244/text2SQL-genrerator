@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local datasets and benchmark outputs
+spider2-lite/
+backend/evaluation_outputs/
+
+# Databases and local state
+*.db
+*.sqlite
+*.sqlite3
